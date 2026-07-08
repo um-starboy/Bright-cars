@@ -50,7 +50,7 @@ export default function CarDetail() {
   }).format(car.price);
 
   const whatsappMessage = encodeURIComponent(
-    `Hi, I'm interested in the ${car.year} ${car.make} ${car.model} (${priceFormatted}) listed on Bright Cars.`
+    `Hi, I'm interested in the ${car.year} ${car.make} ${car.model} (${priceFormatted}) listed on AB Car Markets.`
   );
 
   return (

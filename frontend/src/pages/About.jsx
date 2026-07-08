@@ -6,10 +6,10 @@ export default function About() {
       <section className="max-w-5xl mx-auto px-5 md:px-8 pt-16 pb-12 text-center">
         <p className="text-gold-500 text-xs font-semibold uppercase tracking-widest mb-3">Our Story</p>
         <h1 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">
-          About <span className="text-gradient-gold">Bright Cars</span>
+          About <span className="text-gradient-gold">AB Car Markets</span>
         </h1>
         <p className="text-neutral-400 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
-          Bright Cars was founded on a simple idea: buying or selling a car should feel exciting,
+          AB Car Markets was founded on a simple idea: buying or selling a car should feel exciting,
           not stressful. Based in the heart of Addis Ababa, we've built our reputation on
           transparency, quality vehicles, and treating every customer like family.
         </p>

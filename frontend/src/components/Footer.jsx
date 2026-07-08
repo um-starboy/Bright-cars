@@ -66,7 +66,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-obsidian-700 py-5 text-center text-xs text-neutral-500">
-        © {new Date().getFullYear()} Bright Cars. All rights reserved. · Demo site.
+        © {new Date().getFullYear()} AB Car Markets. All rights reserved. · Demo site.
       </div>
     </footer>
   );

@@ -37,7 +37,7 @@ export default function AdminLogin() {
             <Car size={22} className="text-obsidian-950" strokeWidth={2.5} />
           </div>
           <h1 className="font-display text-2xl font-bold text-white">Admin Login</h1>
-          <p className="text-neutral-500 text-sm mt-1">Bright Cars Dashboard</p>
+          <p className="text-neutral-500 text-sm mt-1">AB Car Markets Dashboard</p>
         </div>
 
         <form onSubmit={handleSubmit} className="bg-obsidian-900 border border-obsidian-700 rounded-2xl p-7 space-y-4">
